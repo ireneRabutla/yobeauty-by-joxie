@@ -1,52 +1,51 @@
-# Yobeauty by Joxie 💄
+# 💄 Yobeauty by Joxie
 
-Welcome to **Yobeauty by Joxie**, a beauty and makeup website created to showcase makeup services, beauty looks, and booking information.
+### Beauty, Confidence & Elegance in Every Look.
 
-## 🌸 About the Website
+Welcome to **Yobeauty by Joxie**, your beauty destination for professional makeup services.
 
-Yobeauty by Joxie is a makeup artist website designed to give clients an opportunity to explore makeup services, view previous makeup looks, and find contact information for bookings and enquiries.
+## 🌸 About Us
 
-The website focuses on beauty, elegance, and simplicity, providing visitors with an attractive and easy-to-use experience.
+Yobeauty by Joxie is a makeup beauty brand dedicated to enhancing natural beauty and helping every client feel confident, beautiful and special.
 
-## ✨ Features
+Our website allows clients to explore our makeup work, learn about our services and get in touch for bookings.
 
-- Beautiful homepage.
-- Introduction to Yobeauty by Joxie.
-- Makeup services section.
-- Makeup photo gallery.
-- Booking information.
-- Contact information.
-- Responsive website design.
+## ✨ Website Features
+
+- 🏠 Beautiful Home Page
+- 💕 About Us Section
+- 💄 Makeup Services
+- 📸 Makeup Photo Gallery
+- 📅 Booking Information
+- 📞 Contact Details
+- 📱 Responsive Website Design
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
-- Embedded images
+- Embedded Images
 
-## 📸 Website Gallery
+## 📷 Our Work
 
-The website includes makeup photographs showcasing different beauty looks and makeup styles.
+Explore our gallery to see some of the makeup looks created by Yobeauty by Joxie.
 
-## 🌐 Live Website
+## 🌐 Visit Our Website
 
-The website will be published using GitHub Pages.
+**Live Website:** Coming Soon!
 
-**Website link:** To be added after publication.
+## 📅 Bookings & Enquiries
 
-## 🚀 How to View the Website
+Interested in booking a makeup appointment?
 
-1. Open the repository.
-2. Open the `index.html` file.
-3. Download it or open it in a web browser.
+Visit our website and use the booking or contact section to get in touch.
 
-Alternatively, visit the live website using the link above once GitHub Pages has been activated.
+## ❤️ Our Mission
 
-## 🎯 Project Purpose
-
-This project was created to establish an online presence for Yobeauty by Joxie, showcase makeup work, and make it easier for potential clients to discover the business and enquire about services.
+Our mission is to make every client feel confident, beautiful and empowered through the art of makeup.
 
 ---
 
-**Yobeauty by Joxie**  
-*Beauty, confidence, and elegance in every look.* ❤️
+### Yobeauty by Joxie
+*Where beauty meets confidence.* 💋
+
